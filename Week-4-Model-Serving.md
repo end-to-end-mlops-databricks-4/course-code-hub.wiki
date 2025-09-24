@@ -1,7 +1,3 @@
----
-layout: default
-title: Lecture 4 - Model Serving Endpoints
----
 
 # Lecture 4: Model Serving Endpoints
 
