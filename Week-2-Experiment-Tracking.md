@@ -1,8 +1,3 @@
----
-layout: default
-title: Lecture 2 - MLflow Experiment Tracking & Model Registry
----
-
 # Lecture 2: MLflow Experiment Tracking & Model Registry
 
 ## Overview
