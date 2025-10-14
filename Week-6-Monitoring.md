@@ -46,9 +46,6 @@ This script generates synthetic data for model inference and introduces intentio
 
 **`notebooks/week6.02_create_alert.py`**
 
-## Notebooks
-- [`week4.05_ab_testing.py`](../notebooks/week4.05_ab_testing.py) - A/B testing implementation and analysis
-
 ## Key Concepts
 
 ### A/B Testing Components
@@ -69,68 +66,7 @@ This script generates synthetic data for model inference and introduces intentio
 - **Model Drift**: Model performance degradation
 - **Prediction Drift**: Output distribution changes
 
-## A/B Testing Framework
-
-### Experiment Design
-1. **Hypothesis Formation**: Clear, testable hypotheses
-2. **Metric Selection**: Primary and secondary metrics
-3. **Sample Size Calculation**: Statistical power analysis
-4. **Randomization Strategy**: User assignment methods
-
-### Implementation Steps
-1. **Traffic Splitting**: Route users to different models
-2. **Data Collection**: Track all relevant metrics
-3. **Statistical Analysis**: Test significance and effect size
-4. **Decision Making**: Go/no-go based on results
-
-## Monitoring Setup
-
-### Key Metrics to Track
-- **Accuracy Metrics**: Model performance over time
-- **Latency Metrics**: Response time percentiles
-- **Volume Metrics**: Request rates and patterns
-- **Error Metrics**: Error rates and types
-
-### Alerting Strategy
-- **Threshold-based**: Simple metric thresholds
-- **Anomaly Detection**: Statistical anomaly identification
-- **Trend Analysis**: Performance trend monitoring
-- **Composite Alerts**: Multiple metric combinations
-
 ## Deliverable
 Implement comprehensive monitoring and A/B testing:
-1. Set up A/B test between two model versions
-2. Implement monitoring dashboard
-3. Configure alerting system
-4. Run statistical analysis of results
-5. Document decision-making process
+1. Implement monitoring dashboard
 
-## Best Practices
-- **Clear Hypotheses**: Define what success looks like
-- **Sufficient Sample Size**: Ensure statistical power
-- **Multiple Metrics**: Don't rely on single metric
-- **Long-term Tracking**: Monitor beyond initial deployment
-- **Documentation**: Record all decisions and learnings
-
-## Common Pitfalls
-- **Peeking**: Checking results too early
-- **Multiple Testing**: Not correcting for multiple comparisons
-- **Selection Bias**: Non-random user assignment
-- **Confounding Variables**: External factors affecting results
-
-## Advanced Topics
-- **Multi-armed Bandits**: Dynamic traffic allocation
-- **Bayesian A/B Testing**: Probabilistic approach
-- **Causal Inference**: Understanding true model impact
-- **Continuous Experimentation**: Always-on testing culture
-
-## Resources
-- [A/B Testing Best Practices](https://exp-platform.com/Documents/2014%20experimentersRulesOfThumb.pdf)
-- [Model Monitoring Guide](https://christophergs.com/machine%20learning/2020/03/14/how-to-monitor-machine-learning-models/)
-- [Statistical Significance Calculator](https://www.evanmiller.org/ab-testing/sample-size.html)
-
----
-
-**Previous**: [Lecture 5 - Advanced Serving](lecture-5.md)
-
-[← Back to Course Overview](../index.md)
